@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8f86c837838132108f7fed70deaad3b7" label="Event Types" max_length="40" name="x_181863_event_m_0_event_types" type="collection">
+        <element label="Event Name" max_length="40" name="event_name" type="string"/>
+        <element choice="1" label="Event Type" max_length="40" name="event_type" type="choice">
+            <choice/>
+        </element>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>
